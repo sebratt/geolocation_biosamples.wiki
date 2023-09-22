@@ -1,6 +1,6 @@
 **Meeting Notes 9/20/2023**
 Jina, Lili, Charlie, and Sarah
-Zoom recording: 
+Zoom recording:[zoom meeting link 9-20-2023](https://arizona.zoom.us/rec/share/1MvushPxVfN2wN6k2p8xMU80UNj5nqCMMgXd24bo9xKw1mQM1_T-14DlkILIBxOO.zgpHHc9iKN4RA5Gp?startTime=1695255614000)
 * GitHub.com/yy/nation-science-project 
 * National dimension of the pipelines. 
 * South Korean example. 
