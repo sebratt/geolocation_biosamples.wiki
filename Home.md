@@ -20,5 +20,5 @@ Analyze the location of the sample from 1992-2021 have the locations changed?
 Example:
 https://www.ncbi.nlm.nih.gov/nuccore/827409863/
 
-We are using this tutorial: [https://docs.scrapy.org/en/latest/intro/tutorial.html](https://docs.scrapy.org/en/latest/intro/tutorial.html)
+We are using this scrapy tutorial to get us started: [https://docs.scrapy.org/en/latest/intro/tutorial.html](https://docs.scrapy.org/en/latest/intro/tutorial.html)
 
